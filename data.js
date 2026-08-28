@@ -85,7 +85,7 @@ const recettes =  [
         repere2: "",
         repere3: "",
         ingredients1Name:"",
-        ingredients1:["3 œufs", "400g de lait concentré non sucré", "400mL de lait", "100g de noix de coco râpée", "50g de caramel"],
+        ingredients1:["3 œufs", "400g de lait concentré sucré", "400mL de lait", "100g de noix de coco râpée", "50g de caramel"],
         ingredients2Name:"",
         ingredients2:[],
         ingredients3Name:"",
@@ -373,7 +373,7 @@ const recettes =  [
         repere2: "",
         repere3: "",
         ingredients1Name:"",
-        ingredients1:["4 escalopes de dinde", "250g de champignons de Paris", "1 échalotte", "2 gousses d'ail", "20cL de crème fraîche", "Sel / Poivre / Basilic / Cumin", "Options : lardons, roquefort",],
+        ingredients1:["4 escalopes de dinde", "250g de champignons de Paris", "1 échalotte", "2 gousses d'ail", "200mL de crème fraîche", "Sel / Poivre / Basilic / Cumin", "Options : lardons, roquefort",],
         ingredients2Name:"",
         ingredients2:[],
         ingredients3Name:"",
@@ -884,7 +884,7 @@ const recettes =  [
         preparation2:["Quiche lorraine (lardons - oignons - gruyère)",
             "Quiche saumon - gruyère - oignons",
             "Quiche thon - gruyère - oignons",  
-            "Voir la recette de la <button class='link' id='quiche_thon' onclick='link(this.id)'>quiche au thon</button>",
+            "Voir la recette de la <button class='link' id='quiche thon oeufs' onclick='link(this.id)'>quiche au thon</button>",
             "Quiche aux légumes (courgettes - tomates - oignons - lardons - gruyère)",
             "Quiche moutarde - tomate - gruyère.",
             "Quiche sauce tomate - aubergines - oignons rouges.",
@@ -1062,12 +1062,12 @@ const recettes =  [
         vegetarien:false,
         etoiles:3,
         saison:[9,10],
-        nb_personnes:"6 personnes",
+        nb_personnes:"6 à 8 personnes",
         ustensiles:["cuisson", "four"],
         ingredients1Name:"",
-        ingredients1:["200g de Nestlé Dessert Corsé", "2 œufs", "115g de beurre", "60g de sucre", "40g de farine", "50g de pépites de chocolat"],
+        ingredients1:["200g de Nestlé Dessert Corsé", "2 œufs", "100g de beurre", "50g de sucre", "40g de farine", "50g de pépites de chocolat"],
         ingredients2Name:"Noix de pécan caramélisées",
-        ingredients2:["100g de noix de pécan", "75g de sucre", "50mL (50g) d'eau"],
+        ingredients2:["75g de noix de pécan", "75g de sucre", "50mL (50g) d'eau"],
         ingredients3Name:"",
         ingredients3:[],
         repere1: "",
@@ -1475,7 +1475,7 @@ const recettes =  [
         repere1: "Préparation de la crème pâtissière (15 minutes)",
         repere2: "Préparation de la crème d'amande (10 minutes)",
         repere3: "Assemblage de la galette",
-        preparation1:["Préparer une <button class='link' id='crème_patissière' onclick='link(this.id)'> crème patissière</button> callibrée sur 1 œuf.",
+        preparation1:["Préparer une <button class='link' id='crème patissière oeufs' onclick='link(this.id)'> crème patissière</button> callibrée sur 1 œuf.",
         ],
         preparation2:["Dans un saladier, mélanger le sucre avec le beurre pommade. Ajouter ensuite la poudre d’amande.",
             "Ajouter les 2 œufs un à un et bien mélanger pour obtenir une crème homogène. Réserver.",
@@ -1683,13 +1683,13 @@ const recettes =  [
         repere1: "Préparation de la pâte sablée",
         repere2: "Préparation de la crème pâtissière",
         repere3: "Dressage de la tarte",
-        preparation1:["En amont, suivre la préparation de la <button class='link' id='patesablee' onclick='link(this.id)'>pâte sablée</button> pour 6 personnes.",
+        preparation1:["En amont, suivre la préparation de la <button class='link' id='pate sable oeufs' onclick='link(this.id)'>pâte sablée</button> pour 6 personnes.",
             "Réserver la pâte au frais pour 30 minutes."
         ],
-        preparation2:["Pendant le temps de réfrigération, préparer une <button class='link' id='crème_patissière' onclick='link(this.id)'>crème patissière</button> callibrée pour un œuf entier.",
+        preparation2:["Pendant le temps de réfrigération, préparer une <button class='link' id='crème patissière oeufs' onclick='link(this.id)'>crème patissière</button> callibrée pour un œuf entier.",
             "Faire la vaisselle et préparer le plan de travail fariné, le cercle à pâtisser, la plaque de cuisson et le papier sulfurisé. Préchauffer le four à 180°C.",
         ],
-        preparation3:["Suivre la recette de la cuisson de la <button class='link' id='patesablee' onclick='link(this.id)'>pâte sablée</button>.",
+        preparation3:["Suivre la recette de la cuisson de la <button class='link' id='pate sablee oeufs' onclick='link(this.id)'>pâte sablée</button>.",
             "Une fois la pâte au four, laver et couper en deux les fraises.",
             "Lorsque la pâte est cuite, étaler la crème patissière et dispoer joliment les fraises."
         ],
@@ -1778,7 +1778,7 @@ const recettes =  [
         repere2: "Préparation de la crème d'amandes",
         repere3: "Montage de la tarte",
         preparation1:["Sortir le beurre à l'avance : 125g pour la pâte sablée et 40g pour la crème d'amandes.",
-            "En amont, suivre la préparation de la <button class='link' id='patesablee' onclick='link(this.id)'>pâte sablée</button> pour 6 personnes.",
+            "En amont, suivre la préparation de la <button class='link' id='pate sablee oeufs' onclick='link(this.id)'>pâte sablée</button> pour 6 personnes.",
             "Réserver la pâte au frais pour 30 minutes.",
             "Pendant le temps de réfrigération, éplucher et couper toutes les rhubarbes en tronçons réguliers de forme losange. Garder de côté 65 tronçons pour la décoration.",
             "Dans une casserole, mettre le reste des tronçons de rhubarbes, avec 80g de sucre. Couper les fraises en morceaux et les ajouter au mélange.",
@@ -1786,7 +1786,7 @@ const recettes =  [
         ],
         preparation2:[
             "Préchauffer le four à 180°C.",
-            "Suivre la recette de la cuisson de la <button class='link' id='patesablee' onclick='link(this.id)'>pâte sablée</button>. Enfourner pour seulement 10 minutes.",
+            "Suivre la recette de la cuisson de la <button class='link' id='pate sablee oeufs' onclick='link(this.id)'>pâte sablée</button>. Enfourner pour seulement 10 minutes.",
             "Pendant la précuisson, dans un saladier, mixer le beurre pommade avec 40g de sucre. Ajouter la poudre d'amande et mélanger.",
             "Intégrer un à un les 2 œufs au mélange, afin d'obtenir une texture homogène. Laisser la préparation de côté.",
         ],
@@ -1882,7 +1882,7 @@ const recettes =  [
         vegetarien:false,
         etoiles:3,
         saison:[],
-        nb_personnes:"8 à 10 gros choux",
+        nb_personnes:"10 à 12 gros choux",
         ustensiles:["cuisson", "four"],
         ingredients1Name:"Pâte à choux",
         ingredients1:["150g de farine", "100g de beurre demi-sel", "250mL d'eau", "4 œufs",],
@@ -1920,7 +1920,7 @@ const recettes =  [
         vegetarien:false,
         etoiles:3,
         saison:[],
-        nb_personnes:"",
+        nb_personnes:"5 à 6 personnes",
         ustensiles:["cuisson", "four"],
         ingredients1Name:"",
         ingredients1:["100g de Nestlé Dessert Corsé", "20g de beurre", "100mL de lait", "Crème glacée à la vanille", "50g d'amandes effilées (optionnel)"],
@@ -1931,9 +1931,10 @@ const recettes =  [
         repere1: "Préparation de la pâte à chou (40 minutes)",
         repere2: "Assemblage des profiteroles",
         repere3: "",
-        preparation1:["Préparer des choux en suivant entièrement la recette de la <button class='link' id='patachou' onclick='link(this.id)'> pâte à choux</button>.",
+        preparation1:["Préparer des choux en suivant entièrement la recette de la <button class='link' id='pate à chou profiteroles oeufs' onclick='link(this.id)'> pâte à choux</button>.",
         ],
         preparation2:["Faire fondre le chocolat au bain marie, avec le beurre et le lait.",
+            "Faire brunir les amandes effilées à la poêle pendant 5 minutes à feu moyen.",
             "Lorsque les choux sont prêts, les laisser refroidir puis les découper horizontalement en deux et les garnir de glace à la vanille.",
             "Ajouter des amandes effilées, la sauce au chocolat, et c'est prêt !"
         ],
@@ -2332,7 +2333,7 @@ const recettes =  [
         repere1: "Préparation de la pâte sablée",
         repere2: "Préparation de la tarte", 
         repere3: "",
-        preparation1:["En amont, suivre la préparation de la <button class='link' id='patesablee' onclick='link(this.id)'>pâte sablée</button>.",
+        preparation1:["En amont, suivre la préparation de la <button class='link' id='pate sablee oeufs' onclick='link(this.id)'>pâte sablée</button>.",
             "Enfourner la pâte pendant 15 minutes à 180°C.",
         ],
         preparation2:["Pendant le temps de précuisson de la pâte, laver, dénoyauter, puis couper en deux toutes les prunes.",
@@ -2417,11 +2418,11 @@ const recettes =  [
         nb_personnes:"4 personnes",
         ustensiles:["cuisson",],
         ingredients1Name:"",
-        ingredients1:["4 blancs de poulet (400-500g)", "2 oignons", "2 gousses d'ail", "400g de yaourt à la grecque", "400mL (400g) de lait de coco", "50g de beurre",],
+        ingredients1:["4 blancs de poulet (500g)", "2 oignons jaunes", "2 gousses d'ail", "400g de yaourt à la grecque", "200mL de lait de coco", "30g de beurre",],
         ingredients2Name:"Fruits secs",
-        ingredients2:["100g de raisins secs", "100g de noix de cajou", "5 cac de poudre d'amandes"],
+        ingredients2:["50g de raisins secs", "50g de noix de cajou", "5 cac de poudre d'amandes"],
         ingredients3Name:"Épices",
-        ingredients3:["2 cac de cardamome en poudre", "1 cac de curcuma en poudre", "1 cac de cumin en poudre", "1 cac de vanille en poudre", "1 cac de gingembre en poudre",],
+        ingredients3:["2 cac de cardamome en poudre", "1 cac de curcuma en poudre", "1 cac de cumin en poudre", "1 cac de gingembre en poudre", "1 cac de vanille en poudre",],
         repere1: "",
         repere2: "", 
         repere3: "",
@@ -2470,9 +2471,9 @@ barrederecherche.addEventListener("input", function(e) {
     rechercher();
 });
 
-input.addEventListener("click", () => {
+/* input.addEventListener("click", () => {
     apparaitre_searchbar();
-});
+}); */
 
 document.addEventListener("click", (e) => {
     // Si la searchbar n'est pas affichée, on ne fait rien
@@ -2484,8 +2485,10 @@ document.addEventListener("click", (e) => {
     if (searchbar.contains(e.target) || boutonRecherche.contains(e.target) || menu_de_filtrage.contains(e.target) || recette.contains(e.target) || croix.contains(e.target)) {
         return;
     }
+
+    if (document.getElementById("li4").classList.contains("cache") && document.getElementById("li2").classList.contains("cache") && searchbar.classList.contains("cache") === false){
     // Sinon on la ferme
-    disparaitre_searchbar();
+    disparaitre_searchbar();}
 });
 
 document.addEventListener("click", (e) => {
@@ -2712,46 +2715,50 @@ function deplier_slider(){
     }
 }
 
+
 function apparaitre_searchbar(){
     ajustement_de_placeholder()
 
     let mql = window.matchMedia("(width < 800px)");
 
     if (document.getElementById("searchbar").classList.contains("cache")){
+
+        /* document.getElementById("searchbar").classList.remove("cache"); */
+        const searchbar = document.getElementById("searchbar");
+        searchbar.classList.remove("cache");
+
+        barrederecherche.focus();
+        barrederecherche.select();
+
+
         const MaTimeline = gsap.timeline();
         MaTimeline
         .add(() => {
-            document.getElementById("searchbar").classList.remove("cache");
-            document.getElementById("barrerecherche").classList.remove("cache");
-
-            if(document.getElementById("test1").checked === true){
+        if(document.getElementById("test1").checked === true){
             document.getElementById("li4bis").classList.remove("cache");
             document.getElementById("li4").classList.add("cache");
-            } else {
+        } else {
             document.getElementById("li2bis").classList.remove("cache");
             document.getElementById("li2").classList.add("cache");
-            }
+        }
+        })
 
-            })
+        if (mql.matches) { 
+            MaTimeline
+            .to(".searchbar", {top:"0px", duration: 0.4, delay: 0, ease: "power2.out"},)
+            .to(".searchbar", {left:"0px", duration: 0.4, delay: 0, ease: "power2.out"}, "-=0.4")
+        } else {
+            MaTimeline
+            .to(".searchbar", {top:"0px", duration: 0.4, delay: 0, ease: "power2.out"},)
+            .to(".searchbar", {left:"calc(100% - 500px)", duration: 0.4, delay: 0, ease: "power2.out"}, "-=0.4")
+        }
 
-    if (mql.matches) { 
         MaTimeline
-        .to(".searchbar", {top:"0px", duration: 0.4, delay: 0, ease: "power2.out"},)
-        .to(".searchbar", {left:"0px", duration: 0.4, delay: 0, ease: "power2.out"}, "-=0.4")
-    } else {
-        MaTimeline
-        .to(".searchbar", {top:"0px", duration: 0.4, delay: 0, ease: "power2.out"},)
-        .to(".searchbar", {left:"calc(100% - 500px)", duration: 0.4, delay: 0, ease: "power2.out"}, "-=0.4")
-    }
-    MaTimeline
-    .add(() => {
-    barrederecherche.focus();
-    barrederecherche.select();
-    surheader.classList.remove("header-compact");
-    console.log("retiré")
-    surheader.classList.remove("header-ultra-compact");
-    ul.classList.remove("ul-compact");
-    })
+        .add(() => {
+        surheader.classList.remove("header-compact");
+        surheader.classList.remove("header-ultra-compact");
+        ul.classList.remove("ul-compact");
+        })
 
     }
     else {
@@ -2787,7 +2794,7 @@ function disparaitre_searchbar(){
     MaTimeline
     .add(() => {
         document.getElementById("searchbar").classList.add("cache");
-        document.getElementById("barrerecherche").classList.add("cache");})
+    })
     }
 
 function charger_champ_recherche(){
@@ -3340,8 +3347,8 @@ function enlever_recette(){
 
     if (mql.matches) { 
             MaTimeline
-            .to(".recette", {top:"130%", duration: 0.6, delay: 0, ease: "power2.out"},)
-            .to(".croix", {top:"143%", duration: 0.6, delay: 0, ease: "power2.out"}, "-=0.6")
+            .to(".recette", {top:"130%", duration: 0.5, delay: 0, ease: "power2.out"},)
+            .to(".croix", {top:"143%", duration: 0.5, delay: 0, ease: "power2.out"}, "-=0.5")
         }
 
         MaTimeline
@@ -3773,5 +3780,5 @@ function link(id) {
     enlever_recette();
     setTimeout(() => {
     afficher_recette(id);
-}, 750);
+}, 600);
 }
