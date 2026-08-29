@@ -646,7 +646,8 @@ div#recherches{
     /* top:5px; */
     padding:65px 0 90px 0;
 
-    overflow-y: scroll;
+    /* overflow-y: scroll; */
+    overflow-y:hidden;
     height: calc(100% - 150px);
 }
 
