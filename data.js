@@ -2727,9 +2727,6 @@ function apparaitre_searchbar(){
         const searchbar = document.getElementById("searchbar");
         searchbar.classList.remove("cache");
 
-        barrederecherche.focus();
-        barrederecherche.select();
-
 
         const MaTimeline = gsap.timeline();
         MaTimeline
@@ -2752,6 +2749,9 @@ function apparaitre_searchbar(){
             .to(".searchbar", {top:"0px", duration: 0.4, delay: 0, ease: "power2.out"},)
             .to(".searchbar", {left:"calc(100% - 500px)", duration: 0.4, delay: 0, ease: "power2.out"}, "-=0.4")
         }
+
+        barrederecherche.focus();
+        barrederecherche.select();
 
         MaTimeline
         .add(() => {
