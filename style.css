@@ -413,7 +413,8 @@ header ul li a img:active{
     margin:0;
     background-color: rgb(255,255,255);
     z-index:998;
-    overflow-y: scroll;
+    /* overflow-y: scroll; */
+    overflow-y:hidden;
     box-shadow: 0px 0px 300px 10px black;
 }
 
@@ -641,9 +642,16 @@ span{
 }
 
 div#recherches{
-    position:relative;
-    top:5px;
+    /* position:relative; */
+    /* top:5px; */
     padding:65px 0 90px 0;
+
+    overflow-y: scroll;
+    height: calc(100% - 150px);
+}
+
+div#recherches::-webkit-scrollbar{
+    display:none;
 }
 
 .validericonsearch{
@@ -1482,7 +1490,7 @@ p.centered{text-align:center; padding:0px 20px 20px 20px; color:white;}
     .searchbar{margin:10px 10px 85px 10px; border-radius: 30px; width:calc(100% - 20px); height:calc(100% - 95px);}
     #sur-barrerecherche{width:calc(100% - 50px); margin:15px 15px 5px 15px;}
     .entete{height:240px;}
-    div#recherches{padding:70px 0 10px 0;}
+    div#recherches{padding:70px 0 10px 0; height: calc(100% - 80px); border-radius: 30px;}
     h2.supertitre{margin-bottom:10px;}
 }
 
