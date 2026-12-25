@@ -2411,9 +2411,9 @@ const recettes =  [
         image:"IMAGES/chicken_korma.jpg",
         prep_active:"40",
         prep_totale:"40",
-        fait:false,
+        fait:true,
         vegetarien:false,
-        etoiles:0,
+        etoiles:3,
         saison:[],
         nb_personnes:"4 personnes",
         ustensiles:["cuisson",],
@@ -2432,6 +2432,36 @@ const recettes =  [
             "Incorporer ensuite le poulet, les raisins secs et les noix de cajou. Ajouter le yaourt à la grecque et le lait de coco. Couvrir et laisser cuire 15 minutes à feu moyen.",
             "À la fin de la cuisson, verser la poudre d'amandes pour épaissir la préparation.",
             "Servir chaud, accompagné de riz."
+        ],
+        preparation2:[""],
+        preparation3:[""],
+    },
+    {
+        nom:"Frites maison",
+        id:"frites au four maison",
+        type:"legume",
+        image:"IMAGES/frites_maison.webp",
+        prep_active:"15",
+        prep_totale:"45",
+        fait:true,
+        vegetarien:true,
+        etoiles:3,
+        saison:[],
+        nb_personnes:"2 personnes",
+        ustensiles:["four",],
+        ingredients1Name:"",
+        ingredients1:["600g de pommes de terre ou patates douces (environ 3/pers.)", "2 cas de maïzena", "2 cas de paprika", "Huile d'olive", "Sel / Poivre / Herbes de provence", ],
+        ingredients2Name:"",
+        ingredients2:[],
+        ingredients3Name:"",
+        ingredients3:[],
+        repere1: "",
+        repere2: "", 
+        repere3: "",
+        preparation1:["Éplucher et couper les pommes de terre en lamelles (pas trop fines, ça rétrécit au four).",
+            "Dans un saladier, mélanger la maïzena avec les épices. Ajouter l'huile et mélanger pour obtenir un mélange homogène.",
+            "Ajouter les morceaux de pommes de terre et bien incorporer l'huile en mélangeant avec les mains.",
+            "Disposer sur une plaque de cuisson et enfourner pour 30 minutes à 200°C."
         ],
         preparation2:[""],
         preparation3:[""],
@@ -2723,7 +2753,6 @@ function apparaitre_searchbar(){
 
     if (document.getElementById("searchbar").classList.contains("cache")){
 
-        /* document.getElementById("searchbar").classList.remove("cache"); */
         const searchbar = document.getElementById("searchbar");
         searchbar.classList.remove("cache");
 
